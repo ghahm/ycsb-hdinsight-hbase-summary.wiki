@@ -1,1 +1,1 @@
-Refereed original version https://github.com/brianfrankcooper/YCSB.
+It's the YCSB guidance for Azure HDInsight HBase referring original version https://github.com/brianfrankcooper/YCSB.
